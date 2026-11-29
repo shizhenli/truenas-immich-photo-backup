@@ -13,28 +13,44 @@ categories:
 category_slug: "photo-backup"
 ---
 
-Your Immich app container keeps restarting after a database migration failed, and the web UI is unreachable. This guide walks you through a controlled diagnosis to break the loop.
+Your Immich app container keeps restarting after a database migration failed, and the web UI is unreachable. The safe path is to preserve the database and photo files, identify the exact Immich version, and restore with the matching backup procedure — not to edit migration bookkeeping directly.
 
-## Check the container logs first
+## Stop the restart loop and preserve the data
 
-Open the TrueNAS shell and run `sudo docker logs --tail 100 immich_server` (or use the app's log viewer). Look for a line containing **immich database migration failed** or a PostgreSQL error such as `relation ... does not exist` or `migration ... dirty`. If you see a dirty migration state, the database schema is inconsistent and the server will keep exiting.
+Record the exact Immich image tag and database image tag first. Stop the app container, but leave the Postgres data volume and the photo/upload volume in place. Copy the database volume or dump and the upload folder to separate backup storage before changing any configuration.
 
-## Inspect the database state
+Do not run `UPDATE`, `DELETE`, or `INSERT` against `pg_migration`, `kysely_migrations`, or any other migration table. Current Immich releases use Kysely's migration table; older releases and third-party builds may differ. Editing migration state can make the schema look complete when tables are still missing, and it can destroy the evidence needed for a compatible restore.
 
-Connect to the Postgres container: `sudo docker exec -it immich_postgres psql -U postgres -d immich`. Run `SELECT * FROM pg_migration;` (or check the migrations table). A row with `dirty = true` confirms a half-applied migration. Also run `SELECT version();` to ensure Postgres is reachable. If the query fails, the database volume may be corrupted or the password changed.
+## Read the failure from the logs
 
-## Stop the restart loop
+Open the TrueNAS shell and inspect the server log:
 
-Stop the app: `sudo docker stop immich_server`. Then either restore the last known-good database backup or, if you have no backup, manually clear the dirty flag with `UPDATE pg_migration SET dirty = false WHERE dirty = true;` only after confirming the migration did not partially alter tables. Restart the stack and watch the logs for a clean startup.
+```bash
+sudo docker logs --tail 200 immich_server
+```
+
+Look for the migration name, PostgreSQL error, and the Immich version in the same startup block. A message about a missing relation, a failed migration, or a container exit before the API starts is evidence of a schema mismatch, not a reason to force the migration table clean. Compare the app image tag with the database version and the release notes for that Immich version.
+
+## Restore a compatible backup
+
+Use Immich's documented backup-and-restore flow: stop the stack, restore the database dump and the upload/photo directory from the same backup set, and start the matching Immich version. The database and uploads are a pair; restoring only one can leave the library inconsistent. If you do not have a compatible backup, keep the current database and uploads untouched while you obtain the matching image or upstream guidance.
 
 ## Verification test
 
-After restart, run `curl -I http://localhost:2283/api/server/ping`. A `200 OK` response means the API is up. Open the web UI and confirm your photo library loads. If the container still restarts, the migration is still failing.
+Start the stack with the matching image tags and follow the startup logs until migrations finish. Run:
+
+```bash
+curl -I http://localhost:2283/api/server/ping
+```
+
+A `200 OK` response, a reachable web UI, a library that lists photos, and no further migration errors in the log are the minimum verification. Check that a known photo thumbnail opens as well; an API-only check does not prove the upload volume is intact.
 
 ## Rollback note
 
-If the fix worsens, restore the pre-migration database dump and the matching Immich version. Keep the old container image tag until the new one is stable. For hands-on help,
+Keep the old container image tag and the pre-change database/upload backup until the new stack has been stable through a restart. If the update worsens, stop the stack, restore the database and uploads from the same backup set, and return to the previous image tag. Do not delete the only database copy.
+
+Official references: [Immich backup and restore](https://docs.immich.app/administration/backup-and-restore/) and [current migration repository](https://github.com/immich-app/immich/blob/main/server/src/repositories/database.repository.ts).
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
 
-[Ask for help](/#consult).
+[Ask for help](/#consult) with the exact image tags, migration log lines, and backup locations.
