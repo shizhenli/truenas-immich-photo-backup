@@ -1,7 +1,7 @@
 ---
 title: "Immich Upload Denied by Dataset Permissions: Diagnose the Storage Path"
 description: "Troubleshoot Immich uploads denied by dataset permissions on TrueNAS. Check ownership, ACLs, and the storage path, then verify with a test file and recover safely."
-seo_title: "Fix Immich Upload Denied by Dataset Permissions on TrueNAS"
+seo_title: "Immich Upload Denied by Dataset Permissions: Diagnose the Storage Path"
 seo_description: "Troubleshoot Immich uploads denied by dataset permissions on TrueNAS. Check ownership, ACLs, and the storage path, then verify with a test file and recover safely."
 keywords:
   - "immich storage path permission"

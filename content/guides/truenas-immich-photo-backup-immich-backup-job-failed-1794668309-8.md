@@ -1,7 +1,7 @@
 ---
 title: "Immich Backup Job Failed: Clear the Stuck Thumbnail Queue on TrueNAS"
 description: "New photos appear but thumbnails never finish generating on TrueNAS. Diagnose the stuck Immich thumbnail queue, clear the failed job, and verify recovery."
-seo_title: "Immich Backup Job Failed: Fix Stuck Thumbnail Generation on TrueNAS"
+seo_title: "Immich Backup Job Failed: Clear the Stuck Thumbnail Queue on TrueNAS"
 seo_description: "New photos appear but thumbnails never finish generating on TrueNAS. Diagnose the stuck Immich thumbnail queue, clear the failed job, and verify recovery."
 keywords:
   - "immich backup job failed"

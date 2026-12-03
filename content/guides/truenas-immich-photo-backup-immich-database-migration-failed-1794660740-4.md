@@ -1,7 +1,7 @@
 ---
 title: "Immich Database Migration Failed: Stop the Restart Loop on TrueNAS"
 description: "Immich container restarting repeatedly after a database migration failure on TrueNAS? Follow these checks to read the logs, verify the database, and recover safely."
-seo_title: "Fix Immich Database Migration Failed on TrueNAS (Restart Loop)"
+seo_title: "Immich Database Migration Failed: Stop the Restart Loop on TrueNAS"
 seo_description: "Immich container restarting repeatedly after a database migration failure on TrueNAS? Follow these checks to read the logs, verify the database, and recover safely."
 keywords:
   - "immich database migration failed"

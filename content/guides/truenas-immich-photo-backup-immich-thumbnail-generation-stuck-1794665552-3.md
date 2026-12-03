@@ -1,7 +1,7 @@
 ---
 title: "Immich Thumbnail Generation Stuck: Diagnose the Real Blocker"
 description: "New photos appear in Immich but thumbnails never finish. Diagnose the thumbnail job, check logs, and recover safely on TrueNAS."
-seo_title: "Immich Thumbnail Generation Stuck on TrueNAS: Fix It"
+seo_title: "Immich Thumbnail Generation Stuck: Diagnose the Real Blocker"
 seo_description: "New photos appear in Immich but thumbnails never finish. Diagnose the thumbnail job, check logs, and recover safely on TrueNAS."
 keywords:
   - "immich thumbnail generation stuck"

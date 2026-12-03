@@ -1,7 +1,7 @@
 ---
 title: "Immich Thumbnail Generation Stuck on TrueNAS: Clear the Queue and Recover"
 description: "New photos appear in Immich but thumbnails never finish on TrueNAS. Diagnose the stuck thumbnail queue, fix the worker, and recover without losing assets."
-seo_title: "Fix Immich Thumbnail Generation Stuck on TrueNAS"
+seo_title: "Immich Thumbnail Generation Stuck on TrueNAS: Clear the Queue and Recover"
 seo_description: "New photos appear in Immich but thumbnails never finish on TrueNAS. Diagnose the stuck thumbnail queue, fix the worker, and recover without losing assets."
 keywords:
   - "immich thumbnail generation stuck"

@@ -1,7 +1,7 @@
 ---
 title: "Immich Thumbnail Generation Stuck: A Controlled Diagnosis for TrueNAS"
 description: "New photos appear in Immich on TrueNAS, but thumbnail generation never finishes. Follow these checks to diagnose the stuck job and recover safely."
-seo_title: "Immich Backup Job Failed: Fix Stuck Thumbnail Generation on TrueNAS"
+seo_title: "Immich Thumbnail Generation Stuck: A Controlled Diagnosis for TrueNAS"
 seo_description: "New photos appear in Immich on TrueNAS, but thumbnail generation never finishes. Follow these checks to diagnose the stuck job and recover safely."
 keywords:
   - "immich backup job failed"

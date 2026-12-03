@@ -1,7 +1,7 @@
 ---
 title: "Immich App Container Restart Loop on TrueNAS: Diagnose the Crash Before It Wipes Your Uploads"
 description: "Stop the Immich container from restarting repeatedly on TrueNAS. Check logs, resources, and storage, then verify recovery without losing your phone photo library."
-seo_title: "Fix Immich App Container Restart Loop on TrueNAS"
+seo_title: "Immich App Container Restart Loop on TrueNAS: Diagnose the Crash Before It Wipes Your Uploads"
 seo_description: "Stop the Immich container from restarting repeatedly on TrueNAS. Check logs, resources, and storage, then verify recovery without losing your phone photo library."
 keywords:
   - "immich app container restart"

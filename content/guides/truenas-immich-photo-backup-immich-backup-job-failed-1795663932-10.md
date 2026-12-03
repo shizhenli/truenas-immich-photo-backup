@@ -1,7 +1,7 @@
 ---
 title: "Immich Backup Job Failed: Thumbnails Stuck and New Assets Not Processing"
 description: "New photos appear in Immich but thumbnails never finish generating. Diagnose the stuck job with specific checks and a verification test."
-seo_title: "Immich Backup Job Failed: Fix Stuck Thumbnail Generation on TrueNAS"
+seo_title: "Immich Backup Job Failed: Thumbnails Stuck and New Assets Not Processing"
 seo_description: "New photos appear in Immich but thumbnails never finish generating. Diagnose the stuck job with specific checks and a verification test."
 keywords:
   - "immich backup job failed"

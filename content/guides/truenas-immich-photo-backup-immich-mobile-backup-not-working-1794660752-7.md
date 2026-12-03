@@ -1,7 +1,7 @@
 ---
 title: "Immich Mobile Backup Stops After the First Batch on TrueNAS"
 description: "Troubleshoot Immich mobile backup stalling after the first batch on TrueNAS. Check server reachability, permissions, and storage, then verify with a test upload."
-seo_title: "Immich Mobile Backup Not Working: Fix First-Batch Stall on TrueNAS"
+seo_title: "Immich Mobile Backup Stops After the First Batch on TrueNAS"
 seo_description: "Troubleshoot Immich mobile backup stalling after the first batch on TrueNAS. Check server reachability, permissions, and storage, then verify with a test upload."
 keywords:
   - "immich mobile backup not working"

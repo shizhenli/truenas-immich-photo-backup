@@ -1,7 +1,7 @@
 ---
 title: "Immich Storage Path Permission: Diagnosing Upload Denied by Dataset Permissions"
 description: "Mobile or web Immich uploads fail with permission denied even though the TrueNAS dataset has free space. Here is a focused check of the immich storage path permission and a verification test."
-seo_title: "Immich Storage Path Permission: Fix Upload Denied on TrueNAS"
+seo_title: "Immich Storage Path Permission: Diagnosing Upload Denied by Dataset Permissions"
 seo_description: "Mobile or web Immich uploads fail with permission denied even though the TrueNAS dataset has free space. Here is a focused check of the immich storage path permission and a verification test."
 keywords:
   - "immich storage path permission"

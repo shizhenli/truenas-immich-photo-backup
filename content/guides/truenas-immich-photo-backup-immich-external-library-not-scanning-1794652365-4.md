@@ -1,7 +1,7 @@
 ---
 title: "Immich External Library Not Scanning: Fix a Mounted Folder With No Assets"
 description: "Troubleshoot an Immich external library that shows no assets after adding a mounted photo folder on TrueNAS, with permission checks and a verification test."
-seo_title: "Immich External Library Not Scanning on TrueNAS: Fix No Assets"
+seo_title: "Immich External Library Not Scanning: Fix a Mounted Folder With No Assets"
 seo_description: "Troubleshoot an Immich external library that shows no assets after adding a mounted photo folder on TrueNAS, with permission checks and a verification test."
 keywords:
   - "immich external library not scanning"

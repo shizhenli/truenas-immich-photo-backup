@@ -1,7 +1,7 @@
 ---
 title: "Immich App Container Restart Loop on TrueNAS: Diagnose and Recover"
 description: "Immich container restarts repeatedly and the web UI is unavailable. Follow these checks to diagnose the loop and restore a stable Immich app container restart."
-seo_title: "Fix Immich App Container Restart Loop on TrueNAS"
+seo_title: "Immich App Container Restart Loop on TrueNAS: Diagnose and Recover"
 seo_description: "Immich container restarts repeatedly and the web UI is unavailable. Follow these checks to diagnose the loop and restore a stable Immich app container restart."
 keywords:
   - "immich app container restart"

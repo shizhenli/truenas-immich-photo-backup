@@ -1,7 +1,7 @@
 ---
 title: "Immich External Library Not Scanning: A Controlled Diagnosis"
 description: "A step-by-step technician guide to diagnose why an Immich external library on TrueNAS shows no assets after mounting, with permission checks, scan verification, and rollback notes."
-seo_title: "Immich External Library Not Scanning on TrueNAS: Fix a Mounted Folder With No Assets"
+seo_title: "Immich External Library Not Scanning: A Controlled Diagnosis"
 seo_description: "A step-by-step technician guide to diagnose why an Immich external library on TrueNAS shows no assets after mounting, with permission checks, scan verification, and rollback notes."
 keywords:
   - "immich external library not scanning"

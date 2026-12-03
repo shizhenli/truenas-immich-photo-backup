@@ -1,7 +1,7 @@
 ---
 title: "Immich Upload Denied by Dataset Permissions: Diagnose the Storage Path Before You Change ACLs"
 description: "Immich uploads fail with permission denied even though the dataset has free space. Learn how to trace the storage path and verify write access before changing ACLs."
-seo_title: "Fix Immich Upload Denied by Dataset Permissions on TrueNAS"
+seo_title: "Immich Upload Denied by Dataset Permissions: Diagnose the Storage Path Before You Change ACLs"
 seo_description: "Immich uploads fail with permission denied even though the dataset has free space. Learn how to trace the storage path and verify write access before changing ACLs."
 keywords:
   - "immich storage path permission"

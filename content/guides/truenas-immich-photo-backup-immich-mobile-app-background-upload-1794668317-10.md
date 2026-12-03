@@ -1,7 +1,7 @@
 ---
 title: "Immich Mobile Backup Stops After First Batch: Fix Background Upload"
 description: "Troubleshoot Immich mobile backup that stops after the first batch on TrueNAS. Check background upload settings, battery optimization, and server logs to restore reliable photo backup."
-seo_title: "Immich Mobile App Background Upload Stops After First Batch"
+seo_title: "Immich Mobile Backup Stops After First Batch: Fix Background Upload"
 seo_description: "Troubleshoot Immich mobile backup that stops after the first batch on TrueNAS. Check background upload settings, battery optimization, and server logs to restore reliable photo backup."
 keywords:
   - "immich mobile app background upload"
