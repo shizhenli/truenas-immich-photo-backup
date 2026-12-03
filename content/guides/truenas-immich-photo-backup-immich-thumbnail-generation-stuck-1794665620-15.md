@@ -33,8 +33,6 @@ Upload one new photo from your phone. Within a few minutes, its thumbnail should
 
 ## Rollback note
 
-If a restart makes things worse, stop the container and restore your last TrueNAS app snapshot before retrying. For guided diagnosis,
+If a restart makes things worse, stop the container and restore your last TrueNAS app snapshot before retrying. For guided diagnosis, [ask for help](/#consult).
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult).

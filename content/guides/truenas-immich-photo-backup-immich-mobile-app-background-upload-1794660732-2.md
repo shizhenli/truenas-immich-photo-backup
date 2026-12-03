@@ -29,8 +29,6 @@ Create a new album with five photos and set it as the only backup source. Start 
 
 ## Rollback and recovery
 
-If you changed battery settings or server URL and the app behaves worse, revert those changes and restart the phone. For a failed batch, delete the partial upload from the Immich web UI and retry. If the problem persists,
+If you changed battery settings or server URL and the app behaves worse, revert those changes and restart the phone. For a failed batch, delete the partial upload from the Immich web UI and retry. If the problem persists, [ask for help](/#consult) with your app logs and TrueNAS pool status. The **immich mobile app background upload** depends on both phone permissions and server reachability, so test each layer separately.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your app logs and TrueNAS pool status. The **immich mobile app background upload** depends on both phone permissions and server reachability, so test each layer separately.

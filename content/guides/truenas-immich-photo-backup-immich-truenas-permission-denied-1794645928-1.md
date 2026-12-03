@@ -27,8 +27,6 @@ Create a test file as the Immich user: `sudo -u apps touch /mnt/yourpool/yourdat
 ## Rollback note
 If you changed ownership recursively and other services break, restore the previous owner with `chown -R root:root /mnt/yourpool/yourdataset` and reapply only the Immich-specific ACL entry. Keep a note of original permissions before editing.
 
-If these steps do not resolve it,
+If these steps do not resolve it, [ask for help](/#consult) with your dataset path and Immich log excerpt.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your dataset path and Immich log excerpt.

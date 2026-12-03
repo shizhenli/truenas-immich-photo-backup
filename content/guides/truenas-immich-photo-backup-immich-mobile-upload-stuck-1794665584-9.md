@@ -27,8 +27,6 @@ Create a new album on the phone with five small photos and enable backup only fo
 ## Recovery note
 Before changing settings, export or note your current Immich backup configuration so you can restore it. If a test upload succeeds, re-enable the full library backup and monitor the first two batches. If the **immich mobile upload stuck** behavior returns, stop the backup and review the server log again with the new timestamps.
 
-If the logs point to a configuration issue you cannot resolve,
+If the logs point to a configuration issue you cannot resolve, [ask for help](/#consult) with the exact error text and timestamps.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with the exact error text and timestamps.

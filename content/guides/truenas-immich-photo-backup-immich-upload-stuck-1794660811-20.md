@@ -31,8 +31,6 @@ On the phone, stop the current backup, clear the Immich app cache, and start a n
 
 If you changed permissions or dataset settings and the backup worsens, revert those changes before troubleshooting further. Keep a snapshot of the upload dataset so you can restore it if a permission change locks out Immich.
 
-If the logs remain unclear after these checks,
+If the logs remain unclear after these checks, [ask for help](/#consult) with the exact log lines and your dataset configuration.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with the exact log lines and your dataset configuration.

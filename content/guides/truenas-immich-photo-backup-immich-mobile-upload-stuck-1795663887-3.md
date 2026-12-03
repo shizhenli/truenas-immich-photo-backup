@@ -30,8 +30,6 @@ After making changes, force-stop the Immich app, clear its cache, and restart th
 ## Rollback and recovery
 If adjustments cause new issues, revert permission changes or re-enable battery optimization. Always back up your Immich database before modifying permissions. For persistent **immich mobile upload stuck** problems, consider resetting the app's backup state or reinstalling the app.
 
-If you need personalized guidance,
+If you need personalized guidance, [ask for help](/#consult).
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult).

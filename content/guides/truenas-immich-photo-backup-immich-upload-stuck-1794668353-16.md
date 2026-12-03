@@ -35,8 +35,6 @@ After making changes, force-stop the Immich app on your phone, clear its cache, 
 
 If permissions changes cause new errors, revert the ownership to the previous values and restart. Keep a note of the original `ls -ld` output before editing.
 
-If the stall persists after these checks,
+If the stall persists after these checks, [ask for help](/#consult) with your log excerpts and permission output.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your log excerpts and permission output.

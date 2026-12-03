@@ -35,8 +35,6 @@ Create a small test folder inside the mounted path with one JPEG, then rescan. I
 
 Before changing ownership or paths, note the original values. If a scan still fails after corrections, remove the external library entry in Immich, restart the container, and re-add it with the verified path. This does not delete original files.
 
-If the **immich external library not scanning** persists after these checks,
+If the **immich external library not scanning** persists after these checks, [ask for help](/#consult).
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult).

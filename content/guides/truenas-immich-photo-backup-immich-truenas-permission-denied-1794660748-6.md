@@ -37,8 +37,6 @@ If this succeeds, retry a small upload in Immich. If it fails, correct ownership
 
 ## Rollback note
 
-Before changing ownership recursively, record the current owner and mode with `ls -ld`. If other services share the dataset, restore the previous ownership and mode instead of leaving broad permissions in place. If the denial persists after ownership and mapping are correct,
+Before changing ownership recursively, record the current owner and mode with `ls -ld`. If other services share the dataset, restore the previous ownership and mode instead of leaving broad permissions in place. If the denial persists after ownership and mapping are correct, [ask for help](/#consult) with the exact ls output and app configuration.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with the exact ls output and app configuration.

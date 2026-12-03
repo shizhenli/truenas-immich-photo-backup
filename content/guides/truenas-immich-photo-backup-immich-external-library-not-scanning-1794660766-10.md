@@ -35,8 +35,6 @@ Create a small test folder with one image inside the mounted path, rescan, and c
 
 If a permission change breaks other apps, restore the previous ownership and test with the small folder again before rescanning the full library.
 
-If the scan still produces no assets,
+If the scan still produces no assets, [ask for help](/#consult) with your mount path and log excerpt.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your mount path and log excerpt.

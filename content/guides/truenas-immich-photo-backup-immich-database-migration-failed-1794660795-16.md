@@ -29,8 +29,6 @@ Start the stack once and watch the logs until the migration step finishes or fai
 
 ## Rollback and recovery
 
-Stop the app, restore the Postgres dataset from the snapshot taken before the update, and pin the Immich image to the previous working tag. Start the stack and confirm the web UI loads. Keep the failed database copy aside for inspection. If the cause is unclear,
+Stop the app, restore the Postgres dataset from the snapshot taken before the update, and pin the Immich image to the previous working tag. Start the stack and confirm the web UI loads. Keep the failed database copy aside for inspection. If the cause is unclear, [ask for help](/#consult) before retrying the upgrade.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) before retrying the upgrade.

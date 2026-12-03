@@ -35,8 +35,6 @@ From the Immich web UI, upload a single small photo. A successful upload with no
 
 Record the original owner, group, and mode before changing them. If Immich or another app breaks, restore those values with `chown` and `chmod` to return to the prior state.
 
-If the checks still point to an unclear ownership mismatch,
+If the checks still point to an unclear ownership mismatch, [ask for help](/#consult) with the `ls -ld` and `id` output.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with the `ls -ld` and `id` output.

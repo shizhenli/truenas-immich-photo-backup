@@ -31,8 +31,6 @@ After correcting one cause, start the app once and watch the logs until you see 
 
 If a recent configuration or version change caused the loop, restore the previous app configuration or snapshot the database and upload datasets before retrying. Keep the failed logs for reference.
 
-If the cause remains unclear,
+If the cause remains unclear, [ask for help](/#consult) with the log excerpt and your dataset layout.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with the log excerpt and your dataset layout.

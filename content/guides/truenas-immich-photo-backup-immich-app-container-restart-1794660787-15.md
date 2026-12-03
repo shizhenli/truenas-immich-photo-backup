@@ -29,8 +29,6 @@ After correcting the cause, start the app and wait five minutes without touching
 
 ## Rollback and recovery
 
-If the loop began after an update, roll back to the previous app version and confirm the UI returns. Keep your photo dataset untouched during rollback so no uploads are lost. For guided diagnosis,
+If the loop began after an update, roll back to the previous app version and confirm the UI returns. Keep your photo dataset untouched during rollback so no uploads are lost. For guided diagnosis, [ask for help](/#consult).
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult).

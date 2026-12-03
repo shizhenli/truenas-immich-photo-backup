@@ -31,8 +31,6 @@ Open the phone browser and navigate to the same URL. If the login page loads, th
 
 Before changing firewall rules or TrueNAS network settings, record the current values. If a change makes the web UI unreachable too, restore the previous rule and confirm LAN access before retrying the phone.
 
-If the browser test still fails after these checks, the issue is likely a firewall rule or app binding specific to the mobile path. For a controlled diagnosis of this **immich server not reachable phone** case,
+If the browser test still fails after these checks, the issue is likely a firewall rule or app binding specific to the mobile path. For a controlled diagnosis of this **immich server not reachable phone** case, [ask for help](/#consult).
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult).

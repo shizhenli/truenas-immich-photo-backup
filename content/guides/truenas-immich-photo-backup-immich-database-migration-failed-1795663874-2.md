@@ -6,6 +6,7 @@ seo_description: "Fix an Immich container that restarts repeatedly after a faile
 keywords:
   - "immich database migration failed"
 date: 2026-11-28T22:25:08+08:00
+lastmod: 2026-11-29T21:24:04+08:00
 publishDate: 2026-11-28T22:25:08+08:00
 draft: false
 categories:

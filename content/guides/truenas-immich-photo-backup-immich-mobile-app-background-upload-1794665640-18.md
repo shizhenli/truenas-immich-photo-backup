@@ -31,8 +31,6 @@ Create a new album on your phone with five photos that have never been backed up
 
 If you changed any settings during diagnosis, revert them to their previous state. For a stuck upload, you can safely restart the Immich container on TrueNAS; this will not delete existing photos. After restart, re-enable background backup and monitor the next batch.
 
-If the stall persists,
+If the stall persists, [ask for help](/#consult) for a guided review of your TrueNAS and Immich configuration.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) for a guided review of your TrueNAS and Immich configuration.

@@ -29,8 +29,6 @@ After correcting the version or restoring the database, start the app and watch 
 
 ## Rollback and recovery
 
-If the migration cannot complete, stop the app and restore the database from the backup taken before the upgrade, then pin the Immich image to the previous working tag. Do not delete the database volume. If you need guided recovery,
+If the migration cannot complete, stop the app and restore the database from the backup taken before the upgrade, then pin the Immich image to the previous working tag. Do not delete the database volume. If you need guided recovery, [ask for help](/#consult).
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult).

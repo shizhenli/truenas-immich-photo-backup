@@ -31,8 +31,6 @@ Upload one small photo from the web interface. A success confirms the path and p
 
 Before editing ACLs, record the current permissions with `getfacl`. If a change makes things worse, restore the saved ACL. Avoid recursive permission changes on a dataset that also holds other data.
 
-If the checks do not isolate the cause,
+If the checks do not isolate the cause, [ask for help](/#consult) before making further changes.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) before making further changes.

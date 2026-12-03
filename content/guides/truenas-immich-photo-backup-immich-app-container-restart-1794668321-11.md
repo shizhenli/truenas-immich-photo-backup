@@ -33,8 +33,6 @@ After correcting the identified issue, restart only the Immich container with `s
 
 ## Rollback and recovery note
 
-If the container still loops, stop it with `sudo docker stop immich_server` to prevent repeated crashes, then restore the last known-good compose file or environment file before retrying. If the cause remains unclear,
+If the container still loops, stop it with `sudo docker stop immich_server` to prevent repeated crashes, then restore the last known-good compose file or environment file before retrying. If the cause remains unclear, [ask for help](/#consult) with the exit code and the first error line from the logs.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with the exit code and the first error line from the logs.

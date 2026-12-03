@@ -29,11 +29,9 @@ Install a network tool app on your phone and ping the TrueNAS IP. A reply confir
 
 ## Rollback and recovery
 
-If you changed the server URL or network settings, revert to the last working configuration. If the app still fails, clear the app's cache or reinstall it, then re-enter the server address. For persistent issues,
+If you changed the server URL or network settings, revert to the last working configuration. If the app still fails, clear the app's cache or reinstall it, then re-enter the server address. For persistent issues, [ask for help](/#consult) from our team.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) from our team.
 
 ## Verification test
 

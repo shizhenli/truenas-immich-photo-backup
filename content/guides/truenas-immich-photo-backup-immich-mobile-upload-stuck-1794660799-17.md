@@ -30,8 +30,6 @@ Create one new photo on the phone, then start backup manually. Watch the server 
 ## Recovery note
 If you changed permissions or paths, restore the previous ownership before retrying, then restart the Immich app. This avoids leaving partial uploads that block the queue.
 
-If the **immich mobile upload stuck** behavior persists after these checks,
+If the **immich mobile upload stuck** behavior persists after these checks, [ask for help](/#consult) with your logs and dataset details.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your logs and dataset details.

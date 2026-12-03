@@ -33,10 +33,8 @@ Upload one new photo from your phone. Within a few minutes the thumbnail should 
 
 ## Rollback note
 
-If changes to dataset permissions caused the stall, restore the previous ownership before retrying. If the issue persists after a restart,
+If changes to dataset permissions caused the stall, restore the previous ownership before retrying. If the issue persists after a restart, [ask for help](/#consult) with your logs and queue screenshot.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your logs and queue screenshot.
 
 If the **immich thumbnail generation stuck** state returns after each restart, capture the worker log before clearing the job again.

@@ -35,8 +35,6 @@ As the Immich user, run `touch /mnt/<pool>/<dataset>/immich/testfile`. A success
 
 ## Rollback note
 
-If the change breaks other services, restore the previous owner and mode recorded from the first `ls -ld` output. For persistent ACL issues,
+If the change breaks other services, restore the previous owner and mode recorded from the first `ls -ld` output. For persistent ACL issues, [ask for help](/#consult) before making broader changes.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) before making broader changes.

@@ -31,8 +31,6 @@ From inside the running container, create a small test file in the upload direct
 
 Before changing ownership or mode, record the original values. If Immich or another service breaks, restore those exact values and restart the container. Do not run recursive permission changes across the whole pool.
 
-If the test still fails after these checks,
+If the test still fails after these checks, [ask for help](/#consult) with your log lines and ls output.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your log lines and ls output.

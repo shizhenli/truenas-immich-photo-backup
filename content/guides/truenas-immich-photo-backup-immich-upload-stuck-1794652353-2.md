@@ -31,8 +31,6 @@ Create one new photo on the phone, then trigger a manual backup. Watch the serve
 
 If you changed permissions or app settings during diagnosis, revert them one at a time and retest with a single photo before starting the full backup again. Keep the original dataset permissions recorded so you can restore them if a change makes things worse.
 
-If the stall returns after these steps,
+If the stall returns after these steps, [ask for help](/#consult) with your server log excerpt and phone model.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your server log excerpt and phone model.

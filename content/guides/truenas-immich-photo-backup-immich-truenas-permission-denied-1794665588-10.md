@@ -33,8 +33,6 @@ Correct ownership or add an ACL entry granting the container user modify rights 
 
 ## Rollback note
 
-Before changing ACLs, record the current `getfacl` output. If uploads still fail or other services lose access, restore the saved ACL and recheck the container user mapping. For guided diagnosis,
+Before changing ACLs, record the current `getfacl` output. If uploads still fail or other services lose access, restore the saved ACL and recheck the container user mapping. For guided diagnosis, [ask for help](/#consult).
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult).

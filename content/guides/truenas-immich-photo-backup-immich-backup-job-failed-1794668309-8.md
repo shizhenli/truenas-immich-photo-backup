@@ -35,8 +35,6 @@ Upload one new photo from your phone. Watch the Thumbnail Generation queue in Ad
 
 If clearing the job makes things worse, stop the app and restore the previous app configuration from your TrueNAS snapshot before restarting. This returns you to the last known state.
 
-If the queue still will not drain after these checks,
+If the queue still will not drain after these checks, [ask for help](/#consult) with your log excerpt and queue counts so the **immich backup job failed** state can be diagnosed precisely.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your log excerpt and queue counts so the **immich backup job failed** state can be diagnosed precisely.

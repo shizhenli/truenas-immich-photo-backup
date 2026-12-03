@@ -30,8 +30,6 @@ Create a small album on your phone with five new photos. Trigger backup and watc
 ## Rollback note
 If you changed ownership and Immich fails to start, revert with `chown -R root:root /mnt/your-pool/immich/upload` and restart. Then consult the Immich documentation for the correct user for your setup.
 
-If the log shows repeated timeouts despite correct permissions,
+If the log shows repeated timeouts despite correct permissions, [ask for help](/#consult) with the exact error line.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with the exact error line.

@@ -33,8 +33,6 @@ After correcting the cause, run `docker restart immich_server` and watch `docker
 
 ## Rollback note
 
-If the loop began after an image update, stop the container and redeploy the previous image tag, then confirm the UI returns before investigating further. If the cause is still unclear,
+If the loop began after an image update, stop the container and redeploy the previous image tag, then confirm the UI returns before investigating further. If the cause is still unclear, [ask for help](/#consult) with the last log lines and exit code. A controlled **immich app container restart** should then stay stable instead of looping.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with the last log lines and exit code. A controlled **immich app container restart** should then stay stable instead of looping.

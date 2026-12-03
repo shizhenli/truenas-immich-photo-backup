@@ -29,8 +29,6 @@ From the Immich container shell, run `touch /path/to/upload/testfile`. If it suc
 
 ## Rollback and recovery
 
-Before changing ownership or ACLs, record the current values. If a change makes things worse, restore the previous owner and mode. Avoid recursive changes on shared datasets. If the checks are inconclusive,
+Before changing ownership or ACLs, record the current values. If a change makes things worse, restore the previous owner and mode. Avoid recursive changes on shared datasets. If the checks are inconclusive, [ask for help](/#consult) with the exact `ls -ld` and `getfacl` output.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with the exact `ls -ld` and `getfacl` output.

@@ -31,8 +31,6 @@ Upload one new photo from your phone and watch the thumbnail queue for five minu
 
 If you restarted or reconfigured the container, re-run thumbnail generation for the affected assets from the admin panel. Keep a snapshot of the Immich dataset before making permission changes so you can roll back cleanly.
 
-If the queue still will not move,
+If the queue still will not move, [ask for help](/#consult).
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult).

@@ -30,8 +30,6 @@ Create a small album on the phone with five new photos and start a manual backup
 ## Rollback and recovery
 If a recent permission or dataset change caused the stall, revert that change in TrueNAS, restart the Immich app, and retry the five-photo test. Do not delete the existing library; the first batch is already stored and will remain intact.
 
-If the test still stalls,
+If the test still stalls, [ask for help](/#consult) with your TrueNAS version, Immich version, and the photo count where it stops.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your TrueNAS version, Immich version, and the photo count where it stops.

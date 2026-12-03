@@ -33,8 +33,6 @@ Create a small test folder with one image inside the mounted path. Trigger a sca
 
 ## Rollback note
 
-If a permission change makes things worse, restore the previous ownership values you recorded before editing. If the scan still fails,
+If a permission change makes things worse, restore the previous ownership values you recorded before editing. If the scan still fails, [ask for help](/#consult) with your mount path and log output.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your mount path and log output.

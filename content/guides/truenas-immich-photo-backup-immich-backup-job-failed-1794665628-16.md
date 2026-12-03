@@ -29,8 +29,6 @@ Restart the Immich server app from TrueNAS. Upload a single new photo from your 
 
 ## Rollback and recovery
 
-If the job remains stuck after these checks, stop the Immich app, back up the database, and restore the most recent working snapshot of the uploads dataset before retrying. This prevents partial thumbnails from corrupting the library. If you need a guided diagnosis,
+If the job remains stuck after these checks, stop the Immich app, back up the database, and restore the most recent working snapshot of the uploads dataset before retrying. This prevents partial thumbnails from corrupting the library. If you need a guided diagnosis, [ask for help](/#consult).
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult).

@@ -31,8 +31,6 @@ Create a test file as the container user inside the upload directory, for exampl
 
 Before changing ACLs, record the current `getfacl` output. If uploads still fail or other apps lose access, restore the saved ACL with `setfacl --restore`. This reverses your change without rebuilding the dataset.
 
-If the checks are inconclusive,
+If the checks are inconclusive, [ask for help](/#consult) with your `ls -ld`, `getfacl`, and container UID output. A confirmed **immich truenas permission denied** diagnosis prevents random ACL edits.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your `ls -ld`, `getfacl`, and container UID output. A confirmed **immich truenas permission denied** diagnosis prevents random ACL edits.

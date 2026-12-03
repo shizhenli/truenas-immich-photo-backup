@@ -33,8 +33,6 @@ Upload one new photo from your phone. Within a few minutes, confirm a thumbnail 
 
 ## Rollback and Recovery
 
-If thumbnails still fail after the restart, stop the app and take a snapshot of the Immich dataset before making further changes. You can then safely regenerate thumbnails from Administration > Jobs without risking original assets. For guided diagnosis,
+If thumbnails still fail after the restart, stop the app and take a snapshot of the Immich dataset before making further changes. You can then safely regenerate thumbnails from Administration > Jobs without risking original assets. For guided diagnosis, [ask for help](/#consult).
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult).

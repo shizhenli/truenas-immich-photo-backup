@@ -31,8 +31,6 @@ Disconnect Wi-Fi, switch to cellular, and start a small backup of 10 new photos.
 
 If you changed battery or proxy settings and the backup worsens, revert to the previous values. To recover unsynced photos, force-stop the Immich app, clear its cache (not data), and restart the backup. Avoid deleting the app, as that removes upload history.
 
-If these steps do not resolve the stall,
+If these steps do not resolve the stall, [ask for help](/#consult) with your server logs and the exact batch size where uploads stop.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your server logs and the exact batch size where uploads stop.

@@ -33,8 +33,6 @@ Restart the Immich app from TrueNAS, then upload one new photo from your phone. 
 
 ## Rollback and Recovery
 
-If the restart does not clear the backlog, pause the thumbnail job, clear the failed jobs, and resume it. Before changing permissions or configuration, snapshot the Immich dataset so you can roll back if the app fails to start. If the **immich thumbnail generation stuck** state returns after these steps, the logs will show whether the cause is storage, permissions, or memory. For a guided review,
+If the restart does not clear the backlog, pause the thumbnail job, clear the failed jobs, and resume it. Before changing permissions or configuration, snapshot the Immich dataset so you can roll back if the app fails to start. If the **immich thumbnail generation stuck** state returns after these steps, the logs will show whether the cause is storage, permissions, or memory. For a guided review, [ask for help](/#consult).
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult).

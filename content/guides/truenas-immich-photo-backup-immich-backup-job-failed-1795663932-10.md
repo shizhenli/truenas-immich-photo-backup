@@ -29,8 +29,6 @@ After fixing permissions or freeing space, restart the Immich container. Then up
 
 ## Rollback and Recovery
 
-If the problem persists, stop the Immich container and restore the `thumbs` folder from a recent backup. Then restart and monitor the job. For further assistance,
+If the problem persists, stop the Immich container and restore the `thumbs` folder from a recent backup. Then restart and monitor the job. For further assistance, [ask for help](/#consult).
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult).

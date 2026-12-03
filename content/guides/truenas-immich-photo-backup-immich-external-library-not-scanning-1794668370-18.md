@@ -33,8 +33,6 @@ Create a small test folder with one JPEG inside the mounted library path, then r
 
 ## Rollback note
 
-If a permission change breaks other apps, restore the previous ownership and mode from your notes before continuing. For deeper diagnosis,
+If a permission change breaks other apps, restore the previous ownership and mode from your notes before continuing. For deeper diagnosis, [ask for help](/#consult).
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult).

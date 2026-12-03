@@ -35,8 +35,6 @@ Upload one small photo from your phone. Watch the jobs page for two minutes. If 
 
 Restart the Immich server container from the TrueNAS apps screen, then recheck the queue. If the queue still does not drain, stop the container, confirm your most recent dataset snapshot exists, and restore that snapshot before retrying. This returns you to a known state if a partial write caused the **immich backup job failed** condition.
 
-If the queue remains stuck after a restart and snapshot check,
+If the queue remains stuck after a restart and snapshot check, [ask for help](/#consult) with your queue counts and container logs.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your queue counts and container logs.

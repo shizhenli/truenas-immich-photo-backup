@@ -31,8 +31,6 @@ On the phone, disable backup, then re-enable it and upload a single new photo. W
 
 If a recent permission or storage change caused the stall, revert that change, restart the Immich container, and retry the single-photo test. Do not delete the existing upload dataset; keep it intact until backup completes.
 
-If these checks do not resolve the stall,
+If these checks do not resolve the stall, [ask for help](/#consult) with your logs and dataset details.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your logs and dataset details.

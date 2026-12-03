@@ -31,8 +31,6 @@ Create a new album on the phone with five small photos and back up only that alb
 
 If a recent Immich update or proxy change preceded the stall, revert that change and restart the app. Before retrying, clear the app's backup queue rather than deleting uploaded assets.
 
-If these checks do not isolate the cause,
+If these checks do not isolate the cause, [ask for help](/#consult) with your log excerpt and phone model.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your log excerpt and phone model.

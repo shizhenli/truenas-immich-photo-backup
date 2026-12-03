@@ -27,8 +27,6 @@ On TrueNAS, verify the Immich dataset has free space and that the pool is not fu
 ## Verification test
 Create a small test album with five new photos on the phone and run backup only for that album. If all five upload and the counter advances, the queue is healthy. If it stops at the first image again, capture the timestamp and recheck the server logs.
 
-If the stall persists after these checks,
+If the stall persists after these checks, [ask for help](/#consult) with your log excerpt and dataset details.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your log excerpt and dataset details.

@@ -33,8 +33,6 @@ Create one small album on the phone with five photos and back up only that album
 
 ## Recover safely
 
-Before changing permissions or restarting containers, note the current dataset settings so you can restore them. After any change, re-run the five-photo test. If the stall returns and you cannot isolate it,
+Before changing permissions or restarting containers, note the current dataset settings so you can restore them. After any change, re-run the five-photo test. If the stall returns and you cannot isolate it, [ask for help](/#consult) with the queue counts and dataset space readings. This **immich mobile upload stuck** pattern is usually resolved by freeing space, correcting write access, or clearing a stalled worker, then retesting with a small album.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with the queue counts and dataset space readings. This **immich mobile upload stuck** pattern is usually resolved by freeing space, correcting write access, or clearing a stalled worker, then retesting with a small album.

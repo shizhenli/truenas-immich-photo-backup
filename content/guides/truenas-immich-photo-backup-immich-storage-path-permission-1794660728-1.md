@@ -35,8 +35,6 @@ Set the upload directory owner and group to the container user, and give the own
 
 Record the original owner, group, and mode before changing them. If uploads still fail, restore those values and re-check the mount path rather than widening permissions further.
 
-If the **immich storage path permission** still blocks uploads after these checks,
+If the **immich storage path permission** still blocks uploads after these checks, [ask for help](/#consult) with your log line and `ls -ldn` output.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your log line and `ls -ldn` output.

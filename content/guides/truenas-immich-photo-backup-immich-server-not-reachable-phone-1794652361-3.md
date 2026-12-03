@@ -35,8 +35,6 @@ After correcting the URL or network, force-close the Immich app, reopen it, and 
 
 If a firewall or app setting change makes the web UI unreachable too, revert that change immediately and confirm LAN access from the computer before retrying the phone.
 
-If the **immich server not reachable phone** problem persists after these checks,
+If the **immich server not reachable phone** problem persists after these checks, [ask for help](/#consult) with your TrueNAS version and app URL.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your TrueNAS version and app URL.

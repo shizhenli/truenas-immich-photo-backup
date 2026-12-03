@@ -29,8 +29,6 @@ Create a new album on the phone with five small photos and start a manual backup
 
 ## Rollback and recovery
 
-If you changed permissions or mounts, restore the previous dataset settings before retrying. If the job remains wedged, restart the Immich app, then re-run the five-photo test. Keep the original error text for support. If the test still fails,
+If you changed permissions or mounts, restore the previous dataset settings before retrying. If the job remains wedged, restart the Immich app, then re-run the five-photo test. Keep the original error text for support. If the test still fails, [ask for help](/#consult) with the job error and dataset details.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with the job error and dataset details.

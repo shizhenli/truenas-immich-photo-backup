@@ -33,8 +33,6 @@ After fixing permissions or space, force-stop the Immich app on your phone, reop
 
 ## Rollback note
 
-If you changed dataset permissions and uploads still fail, revert to the previous owner settings and consult the TrueNAS Immich guide before making further changes. If the issue persists,
+If you changed dataset permissions and uploads still fail, revert to the previous owner settings and consult the TrueNAS Immich guide before making further changes. If the issue persists, [ask for help](/#consult).
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult).

@@ -29,8 +29,6 @@ Create a new album on the phone with five small photos. Start a manual backup an
 
 ## Rollback and recovery
 
-If a recent permission or quota change caused the stall, revert that change and restart the Immich container. Do not delete the existing upload folder; Immich will resume from the last completed asset. If the issue persists,
+If a recent permission or quota change caused the stall, revert that change and restart the Immich container. Do not delete the existing upload folder; Immich will resume from the last completed asset. If the issue persists, [ask for help](/#consult) with your logs and storage details.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your logs and storage details.

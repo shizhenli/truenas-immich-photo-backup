@@ -35,8 +35,6 @@ Upload one small photo from the web UI, then one from the phone. Confirm the fil
 
 Record the previous owner, mode, and ACL before changing them. To recover, restore those values with `chown`, `chmod`, and `setfacl` using your saved output.
 
-If the denial persists after these checks,
+If the denial persists after these checks, [ask for help](/#consult).
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult).

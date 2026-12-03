@@ -31,8 +31,6 @@ Upload one small JPEG from the web UI. Watch the Thumbnail Generation queue for 
 
 Before restarting, stop the Immich app in TrueNAS, confirm the database and upload datasets are intact, then start the app again. If thumbnails still stall, restore the most recent app configuration snapshot and retry the test asset.
 
-If the queue remains stuck after these checks,
+If the queue remains stuck after these checks, [ask for help](/#consult) with your log excerpt and queue counts.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your log excerpt and queue counts.

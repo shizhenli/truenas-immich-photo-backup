@@ -33,8 +33,6 @@ After correcting one issue at a time, start the app and watch the logs for two m
 
 ## Rollback and recovery
 
-If changes make things worse, stop the app and restore the previous configuration or a recent snapshot of the Immich dataset. Then restart and recheck the logs. If the loop persists,
+If changes make things worse, stop the app and restore the previous configuration or a recent snapshot of the Immich dataset. Then restart and recheck the logs. If the loop persists, [ask for help](/#consult) with your log excerpt and restart count. This controlled diagnosis prevents repeated restarts from corrupting uploads and keeps your photo library safe.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your log excerpt and restart count. This controlled diagnosis prevents repeated restarts from corrupting uploads and keeps your photo library safe.

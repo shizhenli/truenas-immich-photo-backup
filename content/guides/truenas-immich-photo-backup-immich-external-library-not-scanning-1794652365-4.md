@@ -23,8 +23,6 @@ In Immich, open Administration > External Libraries, select the library, and ver
 
 Create a test file inside the mounted folder from the TrueNAS shell, for example `touch /mnt/tank/photos/test.jpg`, then run Scan Library again. If the test file is still not discovered, the mount or permissions are wrong. If it appears, the mount is correct and the original files may be in an unsupported format or a subfolder excluded by your settings. Remove the test file afterward.
 
-If the scan still fails after these checks, this is the point where **immich external library not scanning** needs deeper log review. Check the Immich server logs for permission errors or path-not-found messages during the scan job. As a rollback, remove the external library entry, fix the mount or ACL, and re-add it; this does not delete your original photos. For guided diagnosis,
+If the scan still fails after these checks, this is the point where **immich external library not scanning** needs deeper log review. Check the Immich server logs for permission errors or path-not-found messages during the scan job. As a rollback, remove the external library entry, fix the mount or ACL, and re-add it; this does not delete your original photos. For guided diagnosis, [ask for help](/#consult).
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult).

@@ -29,8 +29,6 @@ As the Immich user, run `touch /mnt/<pool>/<dataset>/<immich-upload-path>/perm-t
 
 ## Rollback and recovery
 
-Before changing ownership or ACLs, record the current settings with `getfacl`. Apply the minimal change, such as adding write access for the Immich group, then retest. If uploads still fail, restore the saved ACL and review the container mount again. For guided diagnosis,
+Before changing ownership or ACLs, record the current settings with `getfacl`. Apply the minimal change, such as adding write access for the Immich group, then retest. If uploads still fail, restore the saved ACL and review the container mount again. For guided diagnosis, [ask for help](/#consult).
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult).

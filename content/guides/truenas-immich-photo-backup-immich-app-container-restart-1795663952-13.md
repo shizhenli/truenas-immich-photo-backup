@@ -29,8 +29,6 @@ Stop the app, start it once, and watch the logs for two minutes without interact
 
 ## Roll back if the loop persists
 
-If you changed configuration or upgraded recently, restore the previous app settings or snapshot and retest. Keep the failing logs so the cause is not lost. For a guided review of your specific setup,
+If you changed configuration or upgraded recently, restore the previous app settings or snapshot and retest. Keep the failing logs so the cause is not lost. For a guided review of your specific setup, [ask for help](/#consult).
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult).

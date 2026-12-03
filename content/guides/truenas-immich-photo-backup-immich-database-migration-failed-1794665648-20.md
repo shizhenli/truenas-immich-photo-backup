@@ -33,8 +33,6 @@ Stop the Immich app, start it again, and watch the logs for two minutes. If the 
 
 ## Rollback and recovery
 
-Restore the Postgres dataset from the snapshot taken before the upgrade, then pin Immich to the previous image tag. If no snapshot exists,
+Restore the Postgres dataset from the snapshot taken before the upgrade, then pin Immich to the previous image tag. If no snapshot exists, [ask for help](/#consult) before editing the database directly.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) before editing the database directly.

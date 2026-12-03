@@ -35,8 +35,6 @@ Create a small album of five photos on the phone and start a backup of only that
 
 If you changed ownership or permissions and uploads still fail, restore the previous ownership values you recorded before editing, restart Immich, and retest the five-photo album.
 
-If the stall persists after these checks,
+If the stall persists after these checks, [ask for help](/#consult) with your log excerpt and dataset path.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your log excerpt and dataset path.

@@ -29,8 +29,6 @@ Create a new album on your phone with 5–10 photos. In Immich, trigger a manual
 
 ## Rollback and recovery
 
-If you changed battery or background settings, revert them one at a time to isolate the cause. If the backup still stalls, restart the Immich server container on TrueNAS and re-run the test. For persistent issues,
+If you changed battery or background settings, revert them one at a time to isolate the cause. If the backup still stalls, restart the Immich server container on TrueNAS and re-run the test. For persistent issues, [ask for help](/#consult) with your server logs and app version.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your server logs and app version.

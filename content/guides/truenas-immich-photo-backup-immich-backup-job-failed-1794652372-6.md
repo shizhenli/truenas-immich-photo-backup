@@ -35,8 +35,6 @@ Upload one new photo from your phone. Watch the queue until that single asset fi
 
 Before changing permissions or clearing the queue, snapshot the Immich dataset in TrueNAS. If a restart or permission change makes things worse, roll back to that snapshot and restore the previous state. Clear only the stalled job, not the whole queue, so completed thumbnails are preserved.
 
-If the queue still will not move after these checks,
+If the queue still will not move after these checks, [ask for help](/#consult) with your logs and dataset details.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your logs and dataset details.

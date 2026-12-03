@@ -47,8 +47,6 @@ If it succeeds, remove the test file and retry an upload from the web UI. A succ
 
 Before changing ownership or ACLs, record the current values with `ls -ld` and `getfacl`. If uploads still fail or other services break, restore the previous ownership and ACL entries.
 
-If the check still fails,
+If the check still fails, [ask for help](/#consult) with your `ls -ld` and `getfacl` output.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult) with your `ls -ld` and `getfacl` output.

@@ -31,8 +31,6 @@ Add three new photos to the phone's library. With the app open and the screen on
 
 ## Rollback and recovery
 
-If you changed permissions or settings, revert them to the last known working state before retrying. If the queue remains stuck, restart the Immich service on TrueNAS, then retry the test. For deeper diagnosis,
+If you changed permissions or settings, revert them to the last known working state before retrying. If the queue remains stuck, restart the Immich service on TrueNAS, then retry the test. For deeper diagnosis, [ask for help](/#consult).
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
-
-[Ask for help](/#consult).
