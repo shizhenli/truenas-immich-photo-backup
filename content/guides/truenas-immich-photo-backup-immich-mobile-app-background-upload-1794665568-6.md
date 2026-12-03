@@ -1,7 +1,7 @@
----
+﻿---
 title: "Immich Mobile Backup Stops After the First Batch: Fix Background Upload"
 description: "Troubleshoot Immich mobile backup stalling after the first batch on TrueNAS. Check background upload settings, battery optimization, and server connectivity to restore full photo backup."
-seo_title: "Immich Mobile Backup Stops After First Batch: Fix Background Upload"
+seo_title: "Immich Mobile Backup Stops After the First Batch: Fix Background Upload"
 seo_description: "Troubleshoot Immich mobile backup stalling after the first batch on TrueNAS. Check background upload settings, battery optimization, and server connectivity to restore full photo backup."
 keywords:
   - "immich mobile app background upload"
@@ -32,3 +32,4 @@ Create a new album on your phone with 5–10 photos. In Immich, trigger a manual
 If you changed battery or background settings, revert them one at a time to isolate the cause. If the backup still stalls, restart the Immich server container on TrueNAS and re-run the test. For persistent issues, [ask for help](/#consult) with your server logs and app version.
 
 ![An Immich mobile backup screen and server photo library](/images/service-detail-960.webp "Immich mobile upload and read-back check")
+
